@@ -29,10 +29,6 @@ Paris 🇫🇷 | Passionné par les architectures modernes et les objets connect
 - Solutions IoT scalables (AWS IoT Greengrass, Azure IoT Edge)
 - Sécurité avancée (OAuth2, JWT, encryption des devices)
 
-## 💼 J’ai envie de bosser sur
-- SaaS performants et bien architecturés
-- Projets IoT réels (smart building, industrie 4.0, agriculture connectée)
-- Startups qui veulent un dev full-stack autonome et rigoureux
 
 ## 📫 Contact
 - 📧 benny.tenezeu@gmail.com
